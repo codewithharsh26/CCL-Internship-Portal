@@ -32,28 +32,19 @@ public class SecurityConfig {
                 // ==============================
                 // STUDENT APIs
                 // ==============================
-
-                // Student registration
                 .requestMatchers("/students").permitAll()
                 .requestMatchers("/students/**").permitAll()
 
                 // ==============================
-                // APPLICATION APIs
+                // APPLICATION & ADMIN APIs
                 // ==============================
-
-                // Submit application
-                // View applications
-                .requestMatchers("/api/applications/**").permitAll()
+                .requestMatchers("/api/**").permitAll()
+                .requestMatchers("/admin/**").permitAll()
 
                 // ==============================
                 // ERROR PAGE
                 // ==============================
-
                 .requestMatchers("/error").permitAll()
-
-                // ==============================
-                // OTHER REQUESTS
-                // ==============================
 
                 // Everything else requires authentication
                 .anyRequest().authenticated()
@@ -68,8 +59,9 @@ public class SecurityConfig {
 
         CorsConfiguration configuration = new CorsConfiguration();
 
-        // Frontend URLs
+        // Frontend URLs (Live Vercel + Localhost)
         configuration.setAllowedOrigins(Arrays.asList(
+            "https://ccl-internship-portal-fontend.vercel.app",
             "http://127.0.0.1:5500",
             "http://localhost:5500"
         ));
