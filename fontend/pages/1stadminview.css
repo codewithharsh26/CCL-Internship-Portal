@@ -1,0 +1,308 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8f7;
+    color: #123b34;
+}
+
+.page {
+    min-height: 100vh;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.top-header {
+    background: #00483d;
+    color: white;
+
+    padding: 28px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-header span {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #67d7b0;
+}
+
+.top-header h1 {
+    margin-top: 7px;
+    font-size: 28px;
+}
+
+.back-btn {
+    text-decoration: none;
+    color: white;
+    border: 1px solid #66c9a7;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+    background: white;
+    border: 1px solid #dfe9e6;
+    border-radius: 12px;
+
+    padding: 28px;
+
+    margin-bottom: 22px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+.card-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.card-title span,
+.action-card span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #07955b;
+    font-weight: bold;
+}
+
+.card-title h2,
+.action-card h2 {
+    margin-top: 5px;
+    font-size: 22px;
+}
+
+
+/* =========================
+   DETAILS
+========================= */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px 50px;
+}
+
+.detail {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.detail label,
+.reason-box label {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #78918c;
+}
+
+.detail strong {
+    font-size: 15px;
+    color: #173e37;
+}
+
+
+/* =========================
+   STATUS
+========================= */
+
+.status {
+    padding: 7px 14px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status.pending {
+    background: #fff3df;
+    color: #c47a00;
+}
+
+.status.approved {
+    background: #e3f7ed;
+    color: #07854d;
+}
+
+.status.rejected {
+    background: #fde8e8;
+    color: #c62828;
+}
+
+
+/* =========================
+   REASON
+========================= */
+
+.reason-box {
+    margin-top: 25px;
+    padding-top: 20px;
+
+    border-top: 1px solid #e5ecea;
+}
+
+.reason-box p {
+    margin-top: 10px;
+    line-height: 1.6;
+    color: #536d67;
+}
+
+
+/* =========================
+   DOCUMENTS
+========================= */
+
+.documents {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.document {
+    border: 1px solid #e0e9e6;
+    border-radius: 10px;
+
+    padding: 17px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.document div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.document small {
+    color: #78918c;
+}
+
+.document-btn {
+    background: white;
+    border: 1px solid #16a267;
+    color: #078b54;
+
+    padding: 8px 18px;
+    border-radius: 7px;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   ACTION
+========================= */
+
+.action-card {
+    background: white;
+
+    border: 1px solid #dfe9e6;
+    border-radius: 12px;
+
+    padding: 28px;
+
+    margin-bottom: 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.action-card p {
+    margin-top: 8px;
+    color: #708580;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+}
+
+.actions button {
+    border: none;
+    padding: 12px 25px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.approve-btn {
+    background: #159b57;
+    color: white;
+}
+
+.reject-btn {
+    background: #e74c4c;
+    color: white;
+}
+
+.actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width: 700px) {
+
+    .top-header {
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .action-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .actions {
+        width: 100%;
+    }
+
+    .actions button {
+        flex: 1;
+    }
+}

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CCL Final Admin Dashboard</title>
+
+    <link rel="stylesheet"
+          href="2nsadmidash.css">
+
+</head>
+
+<body>
+
+<div class="admin-dashboard">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <h2>CCL</h2>
+
+            <p>INTERNSHIP PORTAL</p>
+
+        </div>
+
+
+        <!-- ADMIN PROFILE -->
+
+        <div class="admin-profile">
+
+            <div class="admin-avatar">
+                A
+            </div>
+
+            <div>
+
+                <h3>SYSTEM DEPARTMENT</h3>
+
+                <p>Final Approval Admin</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- MENU -->
+
+        <nav class="sidebar-menu">
+
+            <a href="#" class="active">
+
+                <span class="menu-icon">▣</span>
+
+                <span>Dashboard</span>
+
+            </a>
+
+
+            <a href="#">
+
+                <span class="menu-icon">📋</span>
+
+                <span>Applications</span>
+
+                <span class="menu-count"
+                      id="menuCount">
+                    0
+                </span>
+
+            </a>
+
+
+            <a href="#">
+
+                <span class="menu-icon">👨‍🎓</span>
+
+                <span>Students</span>
+
+            </a>
+
+
+            <a href="#">
+
+                <span class="menu-icon">👨‍🏫</span>
+
+                <span>Mentors</span>
+
+            </a>
+
+
+            <a href="#">
+
+                <span class="menu-icon">📍</span>
+
+                <span>Allocations</span>
+
+            </a>
+
+
+            <a href="#">
+
+                <span class="menu-icon">📜</span>
+
+                <span>Certificates</span>
+
+            </a>
+
+
+            <a href="#">
+
+                <span class="menu-icon">🔔</span>
+
+                <span>Notifications</span>
+
+            </a>
+
+
+            <a href="#">
+
+                <span class="menu-icon">⚙</span>
+
+                <span>Settings</span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- LOGOUT -->
+
+        <div class="sidebar-bottom">
+
+            <a href="adminlo.html"
+               class="logout">
+
+                <span>↪</span>
+
+                Logout
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+
+        <!-- HEADER -->
+
+        <header class="top-header">
+
+            <div class="page-title">
+
+                <span>
+                    CCL FINAL ADMINISTRATION
+                </span>
+
+                <h1>
+                    SYSTEM DEPARTMNET
+                </h1>
+
+            </div>
+
+
+            <div class="header-right">
+
+
+                <button class="notification">
+
+                    🔔
+
+                    <span class="notification-dot">
+                    </span>
+
+                </button>
+
+
+                <div class="header-user">
+
+                    <div class="header-avatar">
+                        A
+                    </div>
+
+                    <div>
+
+                        <h3>
+                             Administrator
+                        </h3>
+
+                        
+
+                    </div>
+
+                </div>
+
+
+                <a href="adminlo.html"
+                   class="header-logout">
+
+                    Logout
+
+                </a>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ================= WELCOME ================= -->
+
+        <section class="welcome-section">
+
+            <div>
+
+                <span class="welcome-label">
+
+                    CCL SYSTEM DEPT. ADMINISTRATION
+
+                </span>
+
+
+                <h2>
+
+                    Welcome back, Administrator 👋
+
+                </h2>
+
+
+                <p>
+
+                    Review GM approved applications and
+                    finalize internship mentor, location,
+                    start month and duration.
+
+                </p>
+
+            </div>
+
+
+            <div class="welcome-date">
+
+                <span>
+
+                    PORTAL STATUS
+
+                </span>
+
+
+                <strong>
+
+                    ● System Active
+
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= STAT CARDS ================= -->
+
+        <section class="stats">
+
+
+            <!-- SYSTEM APPROVED -->
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    📋
+                </div>
+
+
+                <div class="stat-info">
+
+                    <span>
+                       SYSTEM APPROVEL
+                    </span>
+
+
+                    <h3 id="totalApplications">
+                        0
+                    </h3>
+
+
+                    <p>
+                        Applications received
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PENDING -->
+
+            <div class="stat-card">
+
+                <div class="stat-icon pending">
+                    ◷
+                </div>
+
+
+                <div class="stat-info">
+
+                    <span>
+                        PENDING FINAL REVIEW
+                    </span>
+
+
+                    <h3 id="pendingApplications">
+                        0
+                    </h3>
+
+
+                    <p>
+                        Require final approval
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ALLOCATED -->
+
+            <div class="stat-card">
+
+                <div class="stat-icon approved">
+                    ✓
+                </div>
+
+
+                <div class="stat-info">
+
+                    <span>
+                        INTERNSHIP ALLOCATED
+                    </span>
+
+
+                    <h3 id="approvedApplications">
+                        0
+                    </h3>
+
+
+                    <p>
+                        Final approval completed
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- REJECTED -->
+
+            <div class="stat-card">
+
+                <div class="stat-icon rejected">
+                    ✕
+                </div>
+
+
+                <div class="stat-info">
+
+                    <span>
+                        FINAL REJECTED
+                    </span>
+
+
+                    <h3 id="rejectedApplications">
+                        0
+                    </h3>
+
+
+                    <p>
+                        Applications rejected
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= APPLICATION TABLE ================= -->
+
+        <section class="dashboard-card applications-card">
+
+
+            <div class="card-header">
+
+                <div>
+
+                    <span>
+                        FINAL APPLICATION MANAGEMENT
+                    </span>
+
+
+                    <h2>
+                        SYSTEM DEPT Approved Applications
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                STUDENT
+                            </th>
+
+                            <th>
+                                COLLEGE
+                            </th>
+
+                            <th>
+                                BRANCH
+                            </th>   
+
+                            <th>
+                                APPLIED ON
+                            </th>
+
+                            <th>
+                                FINAL STATUS
+                            </th>
+
+                            <th>
+                                ACTION
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="applicationTable">
+
+                        <tr>
+
+                            <td colspan="6"
+                                style="
+                                text-align:center;
+                                padding:30px;
+                                ">
+
+                                Loading applications...
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= FINAL ALLOCATION ================= -->
+
+        <section class="dashboard-card allocation-card">
+
+
+            <div class="card-header">
+
+                <div>
+
+                    <span>
+                        FINAL ALLOCATION
+                    </span>
+
+
+                    <h2>
+                        Pending Internship Allocations
+                    </h2>
+
+                </div>
+
+
+                <span class="pending-count"
+                      id="pendingCount">
+
+                    0 Pending
+
+                </span>
+
+            </div>
+
+
+            <div id="allocationList">
+
+                <div class="empty-message">
+
+                    Loading...
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="dashboard-footer">
+
+            <p>
+
+                © 2026 Central Coalfields Limited ·
+                CCL Internship Portal
+
+            </p>
+
+
+            <p>
+
+                Final Admin Dashboard
+
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="2ndadmidash.js"></script>
+
+</body>
+
+</html>

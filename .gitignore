@@ -1,0 +1,27 @@
+# Java build files
+backend/internship-portal/target/
+
+# IDE
+.vscode/
+.idea/
+backend/internship-portal/.idea/
+frontend/.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Student uploads
+backend/internship-portal/uploads/
+
+# Logs
+*.log
+
+# Database backups
+*.bson
+*.dump
+
+# Private keys
+*.pem
+*.key

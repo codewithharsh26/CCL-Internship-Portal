@@ -1,0 +1,676 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7f6;
+}
+
+
+/* =====================================================
+   MAIN PAGE
+===================================================== */
+
+.admin-page {
+
+    min-height: 100vh;
+
+    display: flex;
+}
+
+
+/* =====================================================
+   LEFT SIDE
+===================================================== */
+
+.admin-left {
+
+    width: 45%;
+    min-height: 100vh;
+
+    background: #003b2f;
+
+    color: white;
+
+    padding: 45px 7%;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* Decorative Circle */
+
+.admin-left::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    border-radius: 50%;
+
+    background: rgba(126, 226, 184, 0.08);
+
+    top: -180px;
+    right: -180px;
+}
+
+
+/* Decorative Circle */
+
+.admin-left::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    background: rgba(21, 148, 71, 0.12);
+
+    bottom: -170px;
+    left: -150px;
+}
+
+
+/* =====================================================
+   BRAND
+===================================================== */
+
+.brand {
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.brand h2 {
+
+    font-size: 34px;
+
+    letter-spacing: 3px;
+
+    color: #7ee2b8;
+}
+
+
+.brand p {
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    color: #7ee2b8;
+}
+
+
+/* =====================================================
+   LEFT CONTENT
+===================================================== */
+
+.left-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 500px;
+
+    margin-bottom: 60px;
+}
+
+
+.left-content > span {
+
+    display: block;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    color: #7ee2b8;
+
+    margin-bottom: 20px;
+}
+
+
+.left-content h1 {
+
+    font-size: 44px;
+
+    line-height: 1.15;
+
+    font-weight: 500;
+
+    margin-bottom: 25px;
+}
+
+
+.left-content h1 strong {
+
+    color: #7ee2b8;
+}
+
+
+.left-content > p {
+
+    color: #d6e8e2;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    max-width: 450px;
+
+    margin-bottom: 35px;
+}
+
+
+/* =====================================================
+   FEATURES
+===================================================== */
+
+.features {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+.feature {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+.feature > span {
+
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid rgba(126, 226, 184, 0.5);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #7ee2b8;
+
+    font-size: 16px;
+
+    flex-shrink: 0;
+}
+
+
+.feature h3 {
+
+    font-size: 14px;
+
+    margin-bottom: 4px;
+
+    font-weight: 600;
+}
+
+
+.feature p {
+
+    font-size: 12px;
+
+    color: #a9c8be;
+}
+
+
+/* =====================================================
+   RIGHT SIDE
+===================================================== */
+
+.admin-right {
+
+    width: 55%;
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 40px 50px;
+}
+
+
+/* =====================================================
+   ADMIN BOX
+===================================================== */
+
+.admin-box {
+
+    width: 100%;
+
+    max-width: 500px;
+
+    background: white;
+
+    padding: 42px 45px;
+
+    border-radius: 16px;
+
+    border: 1px solid #e5ece9;
+
+    box-shadow:
+        0 20px 60px rgba(0, 59, 47, 0.08);
+}
+
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.form-heading {
+
+    margin-bottom: 30px;
+}
+
+
+.form-heading span {
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    color: #159447;
+
+    font-weight: 700;
+}
+
+
+.form-heading h2 {
+
+    font-size: 30px;
+
+    color: #003b2f;
+
+    margin: 8px 0;
+}
+
+
+.form-heading p {
+
+    font-size: 13px;
+
+    color: #71807b;
+
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   INPUT
+===================================================== */
+
+.input-group {
+
+    width: 100%;
+
+    margin-bottom: 20px;
+}
+
+
+.input-group label {
+
+    display: block;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    color: #263b35;
+
+    margin-bottom: 7px;
+}
+
+
+.input-group input {
+
+    width: 100%;
+
+    height: 48px;
+
+    padding: 0 14px;
+
+    border: 1px solid #d8e2de;
+
+    border-radius: 7px;
+
+    background: white;
+
+    color: #263b35;
+
+    font-size: 13px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+.input-group input::placeholder {
+
+    color: #9aa8a3;
+}
+
+
+.input-group input:focus {
+
+    border-color: #159447;
+
+    box-shadow:
+        0 0 0 3px rgba(21, 148, 71, 0.08);
+}
+
+
+/* =====================================================
+   LOGIN OPTIONS
+===================================================== */
+
+.login-options {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin: 5px 0 22px;
+
+    font-size: 12px;
+
+    color: #71807b;
+}
+
+
+.login-options label {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    cursor: pointer;
+}
+
+
+.login-options input {
+
+    accent-color: #159447;
+}
+
+
+.login-options a {
+
+    color: #159447;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+
+.login-options a:hover {
+
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   LOGIN BUTTON
+===================================================== */
+
+.admin-login-btn {
+
+    width: 100%;
+
+    height: 48px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #003b2f;
+
+    color: white;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.admin-login-btn span {
+
+    margin-left: 8px;
+
+    font-size: 17px;
+}
+
+
+.admin-login-btn:hover {
+
+    background: #159447;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(21, 148, 71, 0.2);
+}
+
+
+/* =====================================================
+   SECURITY MESSAGE
+===================================================== */
+
+.security-message {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    background: #f3f8f5;
+
+    border: 1px solid #e0ebe6;
+
+    padding: 12px;
+
+    border-radius: 7px;
+
+    margin-top: 22px;
+}
+
+
+.security-message span {
+
+    font-size: 15px;
+}
+
+
+.security-message p {
+
+    font-size: 11px;
+
+    color: #71807b;
+
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   HOME LINK
+===================================================== */
+
+.home-link {
+
+    text-align: center;
+
+    margin-top: 22px;
+}
+
+
+.home-link a {
+
+    color: #7b8884;
+
+    font-size: 12px;
+
+    text-decoration: none;
+}
+
+
+.home-link a:hover {
+
+    color: #159447;
+}
+
+
+/* =====================================================
+   STUDENT LINK
+===================================================== */
+
+.student-link {
+
+    text-align: center;
+
+    margin-top: 14px;
+
+    font-size: 12px;
+
+    color: #71807b;
+}
+
+
+.student-link a {
+
+    color: #159447;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    margin-left: 4px;
+}
+
+
+.student-link a:hover {
+
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .admin-page {
+
+        flex-direction: column;
+    }
+
+
+    .admin-left {
+
+        width: 100%;
+
+        min-height: 500px;
+
+        padding: 40px 8%;
+    }
+
+
+    .admin-right {
+
+        width: 100%;
+
+        min-height: 500px;
+
+        padding: 40px 25px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .admin-left {
+
+        padding: 30px 25px;
+    }
+
+
+    .left-content {
+
+        margin-bottom: 30px;
+    }
+
+
+    .left-content h1 {
+
+        font-size: 34px;
+    }
+
+
+    .left-content > p {
+
+        font-size: 14px;
+    }
+
+
+    .admin-right {
+
+        padding: 30px 20px;
+    }
+
+
+    .admin-box {
+
+        padding: 30px 22px;
+
+        border-radius: 12px;
+    }
+
+}

@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>CCL Admin Login</title>
+
+    <link
+        rel="stylesheet"
+        href="1stadminlog.css"
+    >
+
+    <style>
+
+        /* =========================================
+           LOGIN CREDENTIALS BOX
+        ========================================= */
+
+        .login-credentials {
+            margin: 20px 0;
+            padding: 14px 16px;
+            background: #f1f8f5;
+            border: 1px solid #cce8da;
+            border-radius: 10px;
+        }
+
+
+        .credentials-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: #006b4f;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+
+
+        .credential-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 5px 0;
+            font-size: 13px;
+        }
+
+
+        .credential-row span {
+            color: #666;
+            font-weight: 500;
+        }
+
+
+        .credential-row strong {
+            color: #003b2f;
+            font-family: monospace;
+            font-size: 13px;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="admin-page">
+
+
+    <!-- =========================================
+         LEFT SIDE
+    ========================================== -->
+
+    <div class="admin-left">
+
+
+        <div class="brand">
+
+            <h2>CCL</h2>
+
+            <p>
+                INTERNSHIP PORTAL
+            </p>
+
+        </div>
+
+
+
+        <div class="left-content">
+
+
+            <span>
+                ADMINISTRATION PORTAL
+            </span>
+
+
+            <h1>
+
+                Manage Applications.<br>
+
+                <strong>
+                    Empower Students.
+                </strong>
+
+            </h1>
+
+
+            <p>
+
+                Securely manage internship applications,
+                approvals, student records and mentor allocation
+                through the CCL Internship Portal.
+
+            </p>
+
+
+
+            <!-- =====================================
+                 FEATURES
+            ====================================== -->
+
+            <div class="features">
+
+
+                <!-- FEATURE 1 -->
+
+                <div class="feature">
+
+                    <span>
+                        ✓
+                    </span>
+
+
+                    <div>
+
+                        <h3>
+                            Application Management
+                        </h3>
+
+                        <p>
+                            Review and manage student applications.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 2 -->
+
+                <div class="feature">
+
+                    <span>
+                        ✓
+                    </span>
+
+
+                    <div>
+
+                        <h3>
+                            Approval Process
+                        </h3>
+
+                        <p>
+                            Verify and approve internship requests.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FEATURE 3 -->
+
+                <div class="feature">
+
+                    <span>
+                        ✓
+                    </span>
+
+
+                    <div>
+
+                        <h3>
+                            Mentor Allocation
+                        </h3>
+
+                        <p>
+                            Assign mentors and internship details.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================================
+         RIGHT SIDE
+    ========================================== -->
+
+    <div class="admin-right">
+
+
+        <div class="admin-box">
+
+
+            <!-- =====================================
+                 FORM HEADING
+            ====================================== -->
+
+            <div class="form-heading">
+
+
+                <span>
+                    SECURE ACCESS
+                </span>
+
+
+                <h2>
+                    GM  Login
+                </h2>
+
+
+                <p>
+
+                    Login to access the CCL Internship
+                    Administration Portal.
+
+                </p>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 ADMIN CREDENTIALS
+            ====================================== -->
+
+            <div class="login-credentials">
+
+
+                <div class="credentials-title">
+
+                    🔑 GM Officer(For Demo use this)
+
+                </div>
+
+
+                <div class="credential-row">
+
+                    <span>
+                        Email
+                    </span>
+
+                    <strong>
+                        admin1@ccl.com
+                    </strong>
+
+                </div>
+
+
+                <div class="credential-row">
+
+                    <span>
+                        Password
+                    </span>
+
+                    <strong>
+                        Admin@123
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 LOGIN FORM
+            ====================================== -->
+
+            <form id="adminLoginForm">
+
+
+                <!-- EMAIL -->
+
+                <div class="input-group">
+
+
+                    <label for="adminEmail">
+                        Admin Email
+                    </label>
+
+
+                    <input
+                        type="email"
+                        id="adminEmail"
+                        placeholder="Enter admin email"
+                        required
+                    >
+
+
+                </div>
+
+
+
+                <!-- PASSWORD -->
+
+                <div class="input-group">
+
+
+                    <label for="adminPassword">
+                        Password
+                    </label>
+
+
+                    <input
+                        type="password"
+                        id="adminPassword"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+
+                </div>
+
+
+
+                <!-- =================================
+                     LOGIN OPTIONS
+                ================================== -->
+
+                <div class="login-options">
+
+
+                    <label>
+
+                        <input
+                            type="checkbox"
+                            id="rememberMe"
+                        >
+
+                        Remember me
+
+                    </label>
+
+
+                    <a href="#">
+                        Forgot Password?
+                    </a>
+
+
+                </div>
+
+
+
+                <!-- =================================
+                     LOGIN BUTTON
+                ================================== -->
+
+                <button
+                    type="submit"
+                    class="admin-login-btn"
+                >
+
+                    Login to Dashboard
+
+                    <span>
+                        →
+                    </span>
+
+                </button>
+
+
+            </form>
+
+
+
+            
+
+
+
+            <!-- =====================================
+                 BACK HOME
+            ====================================== -->
+
+            <div class="home-link">
+
+
+                <a href="../harsh.html">
+
+                    ← Back to Home
+
+                </a>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 STUDENT LOGIN
+            ====================================== -->
+
+            <div class="student-link">
+
+
+                Student?
+
+
+                <a href="../pages/login.html">
+
+                    Student Login
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+</div>
+
+
+
+<!-- =============================================
+     ADMIN 1 LOGIN JAVASCRIPT
+================================================= -->
+
+<script>
+
+
+document
+    .getElementById("adminLoginForm")
+    .addEventListener(
+        "submit",
+        function(event) {
+
+
+            /*
+            =========================================
+            STOP NORMAL FORM SUBMISSION
+            =========================================
+            */
+
+            event.preventDefault();
+
+
+
+            /*
+            =========================================
+            ADMIN 1 FIXED CREDENTIALS
+            =========================================
+            */
+
+            const ADMIN1_EMAIL =
+                "admin1@ccl.com";
+
+
+            const ADMIN1_PASSWORD =
+                "Admin@123";
+
+
+
+            /*
+            =========================================
+            GET USER INPUT
+            =========================================
+            */
+
+            const email =
+                document
+                    .getElementById("adminEmail")
+                    .value
+                    .trim();
+
+
+            const password =
+                document
+                    .getElementById("adminPassword")
+                    .value;
+
+
+
+            /*
+            =========================================
+            CHECK EMAIL + PASSWORD
+            =========================================
+            */
+
+            if (
+                email === ADMIN1_EMAIL &&
+                password === ADMIN1_PASSWORD
+            ) {
+
+
+                /*
+                =====================================
+                SAVE LOGIN STATUS
+                =====================================
+                */
+
+                localStorage.setItem(
+                    "admin1LoggedIn",
+                    "true"
+                );
+
+
+
+                /*
+                =====================================
+                OPEN ADMIN 1 DASHBOARD
+                =====================================
+                */
+
+                window.location.href =
+                    "http://127.0.0.1:5500/fontend/pages/admaindash.html";
+
+
+            } else {  
+
+
+                /*
+                =====================================
+                WRONG LOGIN
+                =====================================
+                */
+
+                alert(
+                    "❌ Invalid Admin 1 email or password."
+                );
+
+
+            }
+
+
+        }
+    );
+
+
+</script>
+
+
+</body>
+
+</html>

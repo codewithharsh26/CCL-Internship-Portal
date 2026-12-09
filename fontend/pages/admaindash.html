@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CCL Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admindash.css">
+</head>
+
+<body>
+
+    <div class="admin-dashboard">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <!-- BRAND -->
+            <div class="brand">
+                <h2>CCL</h2>
+                <p>INTERNSHIP PORTAL</p>
+            </div>
+
+
+            <!-- ADMIN PROFILE -->
+            <div class="admin-profile">
+
+                <div class="admin-avatar">
+                    C
+                </div>
+
+                <div>
+                    <h3>CCL GM Office</h3>
+                    <p>GM Office</p>
+                </div>
+
+            </div>
+
+
+            <!-- MENU -->
+            <nav class="sidebar-menu">
+
+                <a href="#" class="active">
+                  <span class="menu-icon">▣</span>
+                <span>Dashboard</span>
+                </a>
+
+                <a href="#">
+                  <span class="menu-icon">📋</span>
+                  <span>Applications</span>
+                </a>
+
+                <a href="#">
+                  <span class="menu-icon">⏳</span>
+                  <span>Pending Approvals</span>
+                  <span class="menu-count"></span>
+                </a>
+
+                <a href="#">
+                  <span class="menu-icon">✓</span>
+                  <span>Approved Applications</span>
+                </a>
+
+                <a href="#">
+                  <span class="menu-icon">✕</span>
+                  <span>Rejected Applications</span>
+                </a>
+
+                <a href="#">
+                  <span class="menu-icon">🔔</span>
+                  <span>Notifications</span>
+                </a>
+
+                <a href="#">
+                  <span class="menu-icon">⚙</span>
+                  <span>Settings</span>
+                </a>
+
+            </nav>
+
+
+            <!-- LOGOUT -->
+            <div class="sidebar-bottom">
+
+                <a href="adminlo.html" class="logout">
+                    <span>↪</span>
+                    Logout
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="main-content">
+
+
+            <!-- TOP HEADER -->
+
+            <header class="top-header">
+
+                <div class="page-title">
+
+                    <span>GM OFFICER</span>
+
+                    <h1>GM (Dashboard)</h1>
+
+                </div>
+
+
+                <div class="header-right">
+
+                    <!-- Notification -->
+
+                    <button class="notification">
+
+                        🔔
+
+                        <span class="notification-dot"></span>
+
+                    </button>
+
+
+                    <!-- Admin -->
+
+                    <div class="header-user">
+
+                        <div class="header-avatar">
+                            A
+                        </div>
+
+                        <div>
+                            <h3>CCL Administrator</h3>
+                            <p>Administrator</p>
+                        </div>
+
+                    </div>
+
+
+                    <a href="adminlo.html" class="header-logout">
+                        Logout
+                    </a>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- ================= WELCOME ================= -->
+
+            <section class="welcome-section">
+
+                <div>
+
+                    <span class="welcome-label">
+                        CCL INTERNSHIP ADMINISTRATION
+                    </span>
+
+                    <h2>
+                        Welcome back, Administrator 👋
+                    </h2>
+
+                    <p>
+                        Manage student applications, approvals and
+                        internship allocations from one centralized portal.
+                    </p>
+
+                </div>
+
+
+                <div class="welcome-date">
+
+                    <span>
+                        PORTAL STATUS
+                    </span>
+
+                    <strong>
+                        ● System Active
+                    </strong>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ================= STAT CARDS ================= -->
+
+            <section class="stats">
+
+
+                <!-- TOTAL -->
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+                        📋
+                    </div>
+
+                    <div class="stat-info">
+
+                        <span>TOTAL APPLICATIONS</span>
+
+                        <h3>24</h3>
+
+                        <p>
+                            All applications
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PENDING -->
+
+                <div class="stat-card">
+
+                    <div class="stat-icon pending">
+                        ◷
+                    </div>
+
+                    <div class="stat-info">
+
+                        <span>PENDING REVIEW</span>
+
+                        <h3>5</h3>
+
+                        <p>
+                            Require attention
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- APPROVED -->
+
+                <div class="stat-card">
+
+                    <div class="stat-icon approved">
+                        ✓
+                    </div>
+
+                    <div class="stat-info">
+
+                        <span>APPROVED</span>
+
+                        <h3>15</h3>
+
+                        <p>
+                            Applications approved
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- REJECTED -->
+
+                <div class="stat-card">
+
+                    <div class="stat-icon rejected">
+                        ✕
+                    </div>
+
+                    <div class="stat-info">
+
+                        <span>REJECTED</span>
+
+                        <h3>4</h3>
+
+                        <p>
+                            Applications rejected
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- ================= APPLICATIONS ================= -->
+
+            <section class="dashboard-card applications-card">
+
+
+                <div class="card-header">
+
+                    <div>
+
+                        <span>APPLICATION MANAGEMENT</span>
+
+                        <h2>
+                            Recent Applications
+                        </h2>
+
+                    </div>
+
+
+                    <a href="#">
+                        View All →
+                    </a>
+
+                </div>
+
+
+
+                <!-- TABLE -->
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>STUDENT</th>
+
+                                <th>COLLEGE</th>
+
+                                <th>BRANCH</th>
+
+                                <th>APPLIED ON</th>
+
+                                <th>STATUS</th>
+
+                                <th>ACTION</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+
+                            <!-- STUDENT 1 -->
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="student-info">
+
+                                        <div class="student-avatar-small">
+                                            H
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Harsh Kumar
+                                            </strong>
+
+                                            <small>
+                                                STU-2026-001
+                                            </small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    DSPMU
+                                </td>
+
+
+                                <td>
+                                    BCA
+                                </td>
+
+
+                                <td>
+                                    10 Sep 2026
+                                </td>
+
+
+                                <td>
+
+                                    <span class="status pending-status">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <button class="view-btn">
+                                        View
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- STUDENT 2 -->
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="student-info">
+
+                                        <div class="student-avatar-small">
+                                            R
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Rahul Kumar
+                                            </strong>
+
+                                            <small>
+                                                STU-2026-002
+                                            </small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    Ranchi University
+                                </td>
+
+
+                                <td>
+                                    MCA
+                                </td>
+
+
+                                <td>
+                                    09 Sep 2026
+                                </td>
+
+
+                                <td>
+
+                                    <span class="status approved-status">
+                                        Approved
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <button class="view-btn">
+                                        View
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- STUDENT 3 -->
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="student-info">
+
+                                        <div class="student-avatar-small">
+                                            A
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Aman Kumar
+                                            </strong>
+
+                                            <small>
+                                                STU-2026-003
+                                            </small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    BIT Mesra
+                                </td>
+
+
+                                <td>
+                                    B.Tech
+                                </td>
+
+
+                                <td>
+                                    08 Sep 2026
+                                </td>
+
+
+                                <td>
+
+                                    <span class="status pending-status">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <button class="view-btn">
+                                        View
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- STUDENT 4 -->
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="student-info">
+
+                                        <div class="student-avatar-small">
+                                            P
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Priya Kumari
+                                            </strong>
+
+                                            <small>
+                                                STU-2026-004
+                                            </small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    DSPMU
+                                </td>
+
+
+                                <td>
+                                    BCA
+                                </td>
+
+
+                                <td>
+                                    07 Sep 2026
+                                </td>
+
+
+                                <td>
+
+                                    <span class="status approved-status">
+                                        Approved
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <button class="view-btn">
+                                        View
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- STUDENT 5 -->
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="student-info">
+
+                                        <div class="student-avatar-small">
+                                            S
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Sumit Kumar
+                                            </strong>
+
+                                            <small>
+                                                STU-2026-005
+                                            </small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    NIT Jamshedpur
+                                </td>
+
+
+                                <td>
+                                    B.Tech
+                                </td>
+
+
+                                <td>
+                                    06 Sep 2026
+                                </td>
+
+
+                                <td>
+
+                                    <span class="status rejected-status">
+                                        Rejected
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <button class="view-btn">
+                                        View
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ================= BOTTOM GRID ================= -->
+
+            <section class="bottom-grid">
+
+
+                <!-- PENDING APPROVAL -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span>REQUIRES ACTION</span>
+
+                            <h2>
+                                Pending Approvals
+                            </h2>
+
+                        </div>
+
+                        <span class="pending-count">
+                            5 Pending
+                        </span>
+
+                    </div>
+
+
+                    <div class="pending-list">
+
+
+                        <div class="pending-item">
+
+                            <div class="pending-avatar">
+                                H
+                            </div>
+
+                            <div class="pending-info">
+
+                                <h3>
+                                    Harsh Kumar
+                                </h3>
+
+                                <p>
+                                    DSPMU · BCA
+                                </p>
+
+                            </div>
+
+                            <button>
+                                Review
+                            </button>
+
+                        </div>
+
+
+
+                        <div class="pending-item">
+
+                            <div class="pending-avatar">
+                                A
+                            </div>
+
+                            <div class="pending-info">
+
+                                <h3>
+                                    Aman Kumar
+                                </h3>
+
+                                <p>
+                                    BIT Mesra · B.Tech
+                                </p>
+
+                            </div>
+
+                            <button>
+                                Review
+                            </button>
+
+                        </div>
+
+
+
+                        <div class="pending-item">
+
+                            <div class="pending-avatar">
+                                N
+                            </div>
+
+                            <div class="pending-info">
+
+                                <h3>
+                                    Neha Kumari
+                                </h3>
+
+                                <p>
+                                    Ranchi University · MCA
+                                </p>
+
+                            </div>
+
+                            <button>
+                                Review
+                            </button>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- QUICK ACTIONS -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span>ADMINISTRATION</span>
+
+                            <h2>
+                                Quick Actions
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="quick-actions">
+
+
+                        <a href="#" class="quick-action">
+
+                            <div>
+                                📋
+                            </div>
+
+                            <span>
+                                Applications
+                            </span>
+
+                            <small>
+                                Review applications →
+                            </small>
+
+                        </a>
+
+
+
+                        <a href="#" class="quick-action">
+
+                            <div>
+                                👨‍🎓
+                            </div>
+
+                            <span>
+                                Students
+                            </span>
+
+                            <small>
+                                Manage students →
+                            </small>
+
+                        </a>
+
+
+
+                        <a href="#" class="quick-action">
+
+                            <div>
+                                👨‍🏫
+                            </div>
+
+                            <span>
+                                Mentors
+                            </span>
+
+                            <small>
+                                Manage mentors →
+                            </small>
+
+                        </a>
+
+
+
+                        <a href="#" class="quick-action">
+
+                            <div>
+                                📍
+                            </div>
+
+                            <span>
+                                Allocation
+                            </span>
+
+                            <small>
+                                Assign internship →
+                            </small>
+
+                        </a>
+
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ================= FOOTER ================= -->
+
+            <footer class="dashboard-footer">
+
+                <p>
+                    © 2026 Central Coalfields Limited ·
+                    CCL Internship Portal
+                </p>
+
+                <p>
+                    Admin Dashboard
+                </p>
+
+            </footer>
+
+
+        </main>
+
+    </div>
+    <script src="admaindash.js"></script>
+
+</body>
+
+</html>

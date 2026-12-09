@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Application Details - CCL Admin</title>
+
+    <link rel="stylesheet"
+          href="1stadminview.css">
+
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- HEADER -->
+
+    <header class="top-header">
+
+        <div>
+            <span>CCL INTERNSHIP PORTAL</span>
+            <h1>Application Details</h1>
+        </div>
+
+        <a href="admindash.html"
+           class="back-btn">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <!-- APPLICATION -->
+
+    <main>
+
+        <!-- STUDENT INFORMATION -->
+
+        <section class="card">
+
+            <div class="card-title">
+
+                <div>
+                    <span>STUDENT INFORMATION</span>
+                    <h2>Personal Details</h2>
+                </div>
+
+                <div id="statusBadge"
+                     class="status pending">
+                    Pending
+                </div>
+
+            </div>
+
+
+            <div class="details-grid">
+
+                <div class="detail">
+                    <label>FULL NAME</label>
+                    <strong id="fullName">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>EMAIL</label>
+                    <strong id="email">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>MOBILE</label>
+                    <strong id="mobile">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>DATE OF BIRTH</label>
+                    <strong id="dob">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>GENDER</label>
+                    <strong id="gender">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>COLLEGE</label>
+                    <strong id="college">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>BRANCH</label>
+                    <strong id="branch">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>SEMESTER</label>
+                    <strong id="semester">Loading...</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACADEMIC INFORMATION -->
+
+        <section class="card">
+
+            <div class="card-title">
+
+                <div>
+                    <span>ACADEMIC INFORMATION</span>
+                    <h2>Academic Details</h2>
+                </div>
+
+            </div>
+
+
+            <div class="details-grid">
+
+                <div class="detail">
+                    <label>CGPA</label>
+                    <strong id="cgpa">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>COURSE</label>
+                    <strong id="course">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>PASSING YEAR</label>
+                    <strong id="passingYear">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>CURRENT SEMESTER</label>
+                    <strong id="currentSemester">Loading...</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERNSHIP -->
+
+        <section class="card">
+
+            <div class="card-title">
+
+                <div>
+                    <span>INTERNSHIP PREFERENCE</span>
+                    <h2>Internship Details</h2>
+                </div>
+
+            </div>
+
+
+            <div class="details-grid">
+
+                <div class="detail">
+                    <label>DEPARTMENT</label>
+                    <strong id="department">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>PREFERRED MONTH</label>
+                    <strong id="preferredMonth">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>PREFERRED LOCATION</label>
+                    <strong id="preferredLocation">Loading...</strong>
+                </div>
+
+                <div class="detail">
+                    <label>DURATION</label>
+                    <strong id="duration">Loading...</strong>
+                </div>
+
+            </div>
+
+
+            <div class="reason-box">
+
+                <label>REASON FOR INTERNSHIP</label>
+
+                <p id="reason">
+                    Loading...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- DOCUMENTS -->
+
+        <section class="card">
+
+            <div class="card-title">
+
+                <div>
+                    <span>DOCUMENTS</span>
+                    <h2>Uploaded Documents</h2>
+                </div>
+
+            </div>
+
+
+            <div class="documents">
+
+                <div class="document">
+
+                    <div>
+                        <strong>
+                            College ID Card
+                        </strong>
+
+                        <small id="idCardFile">
+                            Loading...
+                        </small>
+                    </div>
+
+                    <button id="idCardBtn"
+                            class="document-btn">
+                        View
+                    </button>
+
+                </div>
+
+
+                <div class="document">
+
+                    <div>
+                        <strong>
+                            NOC / Recommendation
+                        </strong>
+
+                        <small id="nocFile">
+                            Loading...
+                        </small>
+                    </div>
+
+                    <button id="nocBtn"
+                            class="document-btn">
+                        View
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ADMIN ACTION -->
+
+        <section class="action-card">
+
+            <div>
+
+                <span>ADMIN 1 REVIEW</span>
+
+                <h2>Application Decision</h2>
+
+                <p id="actionMessage">
+                    Please review the application carefully
+                    before making a decision.
+                </p>
+
+            </div>
+
+
+            <div class="actions">
+
+                <button id="rejectBtn"
+                        class="reject-btn">
+                    ✕ Reject
+                </button>
+
+                <button id="approveBtn"
+                        class="approve-btn">
+                    ✓ Approve
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="1stadminview.js"></script>
+
+</body>
+
+</html>

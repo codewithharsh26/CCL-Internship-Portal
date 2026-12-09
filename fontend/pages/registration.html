@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration page</title>
+    <link rel="stylesheet" href="registration.css">
+</head>
+
+<body>
+
+<div class="registration-page">
+
+    <!-- LEFT -->
+    <div class="registration-left">
+
+        <div class="brand">
+            <h2>CCL</h2>
+            <p>INTERNSHIP PORTAL</p>
+        </div>
+
+        <div class="left-content">
+
+            <span>START YOUR JOURNEY</span>
+
+            <h1>
+                Build Experience.<br>
+                <strong>Shape Your Future.</strong>
+            </h1>
+
+            <p>
+                Begin your professional journey with
+                Central Coalfields Limited.
+            </p>
+
+            <div class="feature">
+
+                <div class="feature">
+                    <span>✓</span>
+
+                    <div>
+                        <h3>Application Tracking</h3>
+                        <p>Track your application status.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT -->
+    <div class="registration-right">
+
+        <div class="registration-box">
+
+            <!-- Heading -->
+            <div class="form-heading">
+
+                <span>CREATE ACCOUNT</span>
+
+                <h2>Registration</h2>
+
+                <p>
+                    Create your account and get started with CCL
+                    Internship Portal.
+                </p>
+
+            </div>
+
+
+            <!-- Registration Form -->
+            <form id="registrationForm">
+
+                <!-- Row 1 -->
+                <div class="form-row">
+
+                    <div class="input-group">
+
+                        <label>Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email address"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Row 2 -->
+                <div class="form-row">
+
+                    <div class="input-group">
+
+                        <label>Mobile Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter your mobile number"
+                            maxlength="10"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Date of Birth</label>
+
+                        <input
+                            type="date"
+                            id="dob"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Gender -->
+                <div class="input-group">
+
+                    <label>Gender</label>
+
+                    <select id="gender" required>
+
+                        <option value="">
+                            Select Gender
+                        </option>
+
+                        <option value="male">
+                            Male
+                        </option>
+
+                        <option value="female">
+                            Female
+                        </option>
+
+                        <option value="other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- College -->
+                <div class="input-group">
+
+                    <label>College / University</label>
+
+                    <select id="college" required>
+                        <option value="dspmu">
+                            DSPMU
+                        </option>
+
+                        <option value="marwari">
+                            MARWARI COLLEGE
+                        </option>
+                        
+                        <option value="Stzavier">
+                            ST ZAVIER
+                        </option>
+
+                        <option value="Gosnner">
+                            Gossner COLLEGE
+                        </option>
+                    </select>
+
+                   
+
+                </div>
+
+
+                <!-- Branch and Semester -->
+                <div class="form-row">
+
+                    <div class="input-group">
+
+                        <label>Branch</label>
+
+                        <select id="branch" required>
+
+                            <option value="">
+                                Select Branch
+                            </option>
+
+                            <option value="Computer Science">
+                                Computer Science
+                            </option>
+
+                            <option value="Information Technology">
+                                Information Technology
+                            </option>
+
+                            <option value="Electronics & Communication">
+                                Electronics & Communication
+                            </option>
+
+                            <option value="Electrical Engineering">
+                                Electrical Engineering
+                            </option>
+
+                            <option value="Mechanical Engineering">
+                                Mechanical Engineering
+                            </option>
+
+                            <option value="Civil Engineering">
+                                Civil Engineering
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Semester</label>
+
+                        <select id="semester" required>
+
+                            <option value="">
+                                Select Semester
+                            </option>
+
+                            <option value="1st Semester">
+                                1st Semester
+                            </option>
+
+                            <option value="2nd Semester">
+                                2nd Semester
+                            </option>
+
+                            <option value="3rd Semester">
+                                3rd Semester
+                            </option>
+
+                            <option value="4th Semester">
+                                4th Semester
+                            </option>
+
+                            <option value="5th Semester">
+                                5th Semester
+                            </option>
+
+                            <option value="6th Semester">
+                                6th Semester
+                            </option>
+
+                            <option value="7th Semester">
+                                7th Semester
+                            </option>
+
+                            <option value="8th Semester">
+                                8th Semester
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Password -->
+                <div class="input-group">
+
+                    <label>Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Create a password"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Confirm Password -->
+                <div class="input-group">
+
+                    <label>Confirm Password</label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Terms -->
+                <div class="terms">
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        required
+                    >
+
+                    <label for="terms">
+
+                        I agree to the
+                        <a href="#">Terms & Conditions</a>
+
+                    </label>
+
+                </div>
+
+
+                <!-- Register Button -->
+                <button
+                    type="submit"
+                    class="register-btn"
+                >
+
+                    Create Account
+
+                    <span>→</span>
+
+                </button>
+
+            </form>
+
+
+            <!-- Login -->
+            <div class="login-link">
+
+                Already have an account?
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </div>
+
+
+            <!-- Back Home -->
+            <div class="home-link">
+
+                <a href="../index.html">
+                    ← Back to Home
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- JavaScript -->
+<script src="registration.js"></script>
+
+</body>
+</html>
