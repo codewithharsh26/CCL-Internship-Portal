@@ -26,7 +26,7 @@ document.getElementById("registrationForm").addEventListener("submit", async fun
 
     try {
 
-        const response = await fetch("http://localhost:8080/students", {
+        const response = await fetch("https://ccl-internship-portal.onrender.com/students", {
 
             method: "POST",
 

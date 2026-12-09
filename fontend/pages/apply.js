@@ -2,7 +2,8 @@
    API
 ===================================================== */
 
-const API_URL = "http://localhost:8080/api/applications";
+const BASE_URL = "https://ccl-internship-portal.onrender.com";
+const API_URL = `${BASE_URL}/api/applications`;
 
 
 /* =====================================================
@@ -43,7 +44,7 @@ async function loadStudentData() {
 
         const response =
             await fetch(
-                `http://localhost:8080/students/${studentId}`
+                `${BASE_URL}/students/${studentId}`
             );
 
         if (!response.ok) {
@@ -109,8 +110,8 @@ async function loadStudentData() {
                 student.name;
 
             /*
-             * Trigger input event so that
-             * summaryName also updates
+- Trigger input event so that
+- summaryName also updates
              */
             fullName.dispatchEvent(
                 new Event("input")
