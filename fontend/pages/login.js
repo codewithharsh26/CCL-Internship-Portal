@@ -7,7 +7,7 @@ document.getElementById("loginForm").addEventListener("submit", async function (
 
     try {
 
-        const response = await fetch("http://localhost:8080/students");
+        const response = await fetch("https://ccl-internship-portal.onrender.com/students");
 
         const students = await response.json();
 
@@ -20,6 +20,7 @@ document.getElementById("loginForm").addEventListener("submit", async function (
             alert("Login successful!");
 
             localStorage.setItem("student", JSON.stringify(student));
+            localStorage.setItem("studentId", student.id || student._id);
 
             window.location.href = "stdash.html";
 
