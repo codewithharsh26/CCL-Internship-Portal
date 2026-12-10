@@ -3,7 +3,7 @@
    API
 ===================================================== */
 
-const API_URL = "http://localhost:8080/api/applications";
+const API_URL = "https://ccl-internship-portal.onrender.com/api/applications";
 
 
 /* =====================================================
